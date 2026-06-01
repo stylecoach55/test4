@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #111827;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.section-container {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+}
+
+.section-eyebrow {
+  @apply text-sm font-bold uppercase tracking-[0.28em] text-brand-purple;
+}
+
+.section-title {
+  @apply mt-3 text-3xl font-bold tracking-tight text-brand-dark sm:text-4xl lg:text-5xl;
+}
+
+.section-description {
+  @apply mt-5 max-w-3xl text-base leading-8 text-brand-gray sm:text-lg;
+}
